@@ -170,7 +170,7 @@ I'm an **AI Engineer at Zayed for Good Foundation** in Abu Dhabi. I build AI tha
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=FathirAMM&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=ffffff" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=FathirAMM&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=ffffff" alt="GitHub stats"/>
 <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FathirAMM&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=ffffff" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com/?user=FathirAMM&theme=tokyonight&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="GitHub streak"/>
