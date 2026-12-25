@@ -1,139 +1,187 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Mohamed%20Fathir&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Scientist%20•%20AI/ML%20Engineer%20•%20Data%20Engineer&descAlignY=60&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=200&section=header&text=Mohamed%20Fathir&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%E2%80%A2%20AI%20Agents%20%E2%80%A2%20RAG%20%E2%80%A2%20Document%20AI&descAlignY=60&descSize=18" width="100%"/>
 
-<a href="https://www.fathir.live/">
-  <img src="https://img.shields.io/badge/Portfolio-fathir.live-00D9FF?style=for-the-badge&logo=google-chrome&logoColor=white" />
-</a>
-<a href="https://www.linkedin.com/in/mohamed-fathir-538951204/">
-  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="https://medium.com/@fathir.majeed">
-  <img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" />
-</a>
-<a href="https://www.instagram.com/mohamed.fathir/">
-  <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00D9FF&center=true&vCenter=true&width=640&lines=AI+Engineer+at+Zayed+for+Good+Foundation;Building+AI+agents+and+RAG+systems;Document+AI+and+OCR+with+vision-language+models;Private%2C+on-premise+LLMs" alt="Typing intro" />
 
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=fathir&style=for-the-badge&color=00D9FF)
+<a href="https://www.fathir.live/"><img src="https://img.shields.io/badge/Portfolio-fathir.live-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/mohamed-fathir-538951204/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://medium.com/@fathir.majeed"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
+<a href="https://www.instagram.com/mohamed.fathir/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
 
 </div>
 
 ---
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> About Me
+## 👋 About me
 
-```python
-class Fathir:
-    def __init__(self):
-        self.role        = "Data Scientist"
-        self.company     = "Kainovation"
-        self.location    = "Turning data into decisions"
-        self.focus       = ["Machine Learning", "Generative AI", "Data Engineering"]
-        self.currently   = "Building intelligent systems that scale"
-        self.philosophy  = "Data tells stories — I help it speak clearly"
+I'm an **AI Engineer at Zayed for Good Foundation** in Abu Dhabi. I build AI that helps people make better decisions: **AI agents**, **RAG systems**, **document AI (OCR)** and **private, on-premise LLM apps**.
 
-    def say_hi(self):
-        print("Thanks for stopping by — let's build something great.")
-
-me = Fathir()
-me.say_hi()
-```
+- 🔭 **Now:** AI for philanthropy at Zayed for Good Foundation
+- 🧠 **Before:** 3.5 years of ML, data science and GenAI at Kainovation Technologies
+- 🎓 **Studied:** BSc (Hons) in IT & Management (AI), University of Colombo
+- 📚 **Learning:** Azure AI apps and agents (Microsoft AI-103)
+- ✍️ **Writing:** about data and AI on [Medium](https://medium.com/@fathir.majeed)
 
 <br/>
 
-## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28"> What I Do
+## 💼 Experience
 
 <table>
 <tr>
-<td width="33%" valign="top" align="center">
-<img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" width="60"/>
-<h3>AI / ML Engineering</h3>
-<p>Designing and deploying production-grade ML models, from classical algorithms to deep learning and LLMs.</p>
+<td width="80" align="center" valign="top"><img src="assets/logos/zayed-for-good.png" width="56" alt="Zayed for Good Foundation"/></td>
+<td valign="top">
+<b>AI Engineer</b> · Zayed for Good Foundation<br/>
+<sub>Mar 2026 – Present · Abu Dhabi, UAE</sub>
+<ul>
+<li>Build AI applications that help a UAE philanthropy foundation make faster, better-informed decisions.</li>
+<li>Design an AI decision-support system to appraise candidate projects using public development data (IATI, FAO, World Bank).</li>
+<li>Build OCR and document intelligence services with self-hosted vision-language models.</li>
+<li>Run open-weight LLMs on in-house servers with vLLM, so sensitive data never leaves the organisation.</li>
+</ul>
 </td>
-<td width="33%" valign="top" align="center">
-<img src="https://img.icons8.com/fluency/96/combo-chart--v1.png" width="60"/>
-<h3>Data Science</h3>
-<p>Translating raw data into actionable insights through statistical analysis, modeling, and storytelling.</p>
+</tr>
+<tr>
+<td width="80" align="center" valign="top"><img src="assets/logos/kainovation.png" width="56" alt="Kainovation Technologies"/></td>
+<td valign="top">
+<b>AI Engineer</b> · Kainovation Technologies<br/>
+<sub>Jul 2024 – Jan 2026</sub>
+<ul>
+<li>Built a privacy-preserving AI platform, from data ingestion to multi-LLM inference and secure CI/CD.</li>
+<li>Built a benchmarking framework to automate model testing and validation.</li>
+<li>Built OCR and document intelligence pipelines for invoices and forms, and a Text-to-SQL system for ERP users.</li>
+<li>Shipped real-time PPE detection with custom YOLO models and a multi-agent backend for AR assistants.</li>
+</ul>
+<b>Data Scientist</b> · <sub>Jan 2023 – Jun 2024</sub>
+<ul>
+<li>Churn prediction pipeline with Kafka, Airflow and MLflow; price forecasting; route optimisation with OR-Tools; social media sentiment analysis.</li>
+</ul>
+<b>Machine Learning Engineer Intern</b> · <sub>Jun 2022 – Dec 2022</sub>
+<ul>
+<li>Power plant analytics dashboard, algorithmic trading research, data scraping pipelines and Streamlit dashboards.</li>
+</ul>
 </td>
-<td width="33%" valign="top" align="center">
-<img src="https://img.icons8.com/fluency/96/data-configuration.png" width="60"/>
-<h3>Data Engineering</h3>
-<p>Building robust pipelines and scalable data infrastructure on cloud platforms.</p>
+</tr>
+<tr>
+<td width="80" align="center" valign="top"><img src="assets/logos/freelance.png" width="56" alt="Freelance"/></td>
+<td valign="top">
+<b>AI Engineer | Data Scientist</b> · Freelance<br/>
+<sub>Jan 2021 – Present</sub>
+<ul>
+<li>Custom chatbots, RAG pipelines and multi-agent systems with LangChain, LangGraph, n8n and AutoGen.</li>
+<li>OCR, image classification and data pipelines on Azure, AWS and GCP.</li>
+</ul>
 </td>
 </tr>
 </table>
 
 <br/>
 
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="28"> Tech Stack
+## 🎓 Education
+
+<table>
+<tr>
+<td width="80" align="center" valign="top"><img src="assets/logos/uoc.png" width="56" alt="University of Colombo"/></td>
+<td valign="top"><b>BSc (Hons) in IT & Management, AI</b> · University of Colombo, Sri Lanka<br/><sub>Mar 2020 – Jun 2024 · CGPA 3.64 / 4.00</sub></td>
+</tr>
+<tr>
+<td width="80" align="center" valign="top"><img src="assets/logos/jlu-giessen.png" width="56" alt="Justus Liebig University Giessen"/></td>
+<td valign="top"><b>IT Systems in Enterprises</b> · Justus Liebig University Giessen, Germany (student exchange)<br/><sub>Apr 2023 – Oct 2023</sub></td>
+</tr>
+</table>
+
+<br/>
+
+## 🚀 Featured projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [**Marketing Multi-Agent System**](https://github.com/FathirAMM/marketing-agent) | Agents that research, write and design brand-aligned campaigns | Google ADK, Gemini, Qdrant, Cloud Run |
+| [**Customer Churn Pipeline**](https://github.com/FathirAMM/customer-churn-pipeline) | End-to-end MLOps pipeline with real-time streaming | Kafka, Airflow, MLflow, PySpark, AWS |
+| [**Construction Document Automation**](https://github.com/FathirAMM/ocr-construction-documents) | Reads and generates WIR, NCR and RFI documents with OCR and LLMs | Docling, Gemini, FastAPI |
+| [**PPE Detection System**](https://github.com/FathirAMM/PPE-Detection) | Real-time helmet, vest and glove detection from video | YOLO, OpenCV, Streamlit, Docker |
+| [**Annual Report Chatbot**](https://github.com/FathirAMM/Code_Crawlers) | Multimodal RAG over text, tables and charts in PDFs | LangChain, GPT-4 Vision, FAISS, React |
+
+<br/>
+
+## 🛠️ Tech stack
 
 <div align="center">
 
-**Languages**
+**LLMs, agents & GenAI**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white)
+![Google ADK](https://img.shields.io/badge/Google%20ADK-4285F4?style=flat-square&logo=google&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![vLLM](https://img.shields.io/badge/vLLM-30A2FF?style=flat-square)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 
-**ML / AI / Data**
+**Machine learning & computer vision**
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+![Ultralytics](https://img.shields.io/badge/Ultralytics%20YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
 
-**Big Data & Visualization**
+**Cloud & data**
 
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure%20AI%20Foundry-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS%20Bedrock-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Vertex AI](https://img.shields.io/badge/Vertex%20AI-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
 
-**Cloud & DevOps**
+**Languages & databases**
 
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logo=qdrant&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)
 
 </div>
 
 <br/>
 
-## <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="28"> GitHub Stats
+## 🏆 Highlights
+
+- 🥇 **Champion**, Cambio Code & Design Challenge, ICTer 2023
+- 🌟 **Most Popular Researcher**, 24th ICTer International Conference, 2024
+- 🥉 **2nd Runners-Up**, ICDS 2023 Machine Learning Hackathon (John Keells Group x University of Colombo)
+- 🌍 **Top 25 worldwide**, IEEE IES International Generative AI Hackathon, 2024
+- ☁️ **Champion Milestone**, Google Cloud Arcade, 2024
+
+<br/>
+
+## 📊 GitHub stats
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=fathir&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=ffffff" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fathir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=ffffff" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=FathirAMM&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=ffffff" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=FathirAMM&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=ffffff" alt="Top languages"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=fathir&theme=tokyonight&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=fathir&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=ffffff" width="98%"/>
+<img src="https://streak-stats.demolab.com/?user=FathirAMM&theme=tokyonight&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="GitHub streak"/>
 
 </div>
 
 <br/>
 
-## <img src="https://media.giphy.com/media/jpVnCRxwhJsyM8iWQa/giphy.gif" width="28"> Currently
-
-- 🔭 Working on **AI/ML projects** at [**Kainovation**](https://kainovation.com)
-- 🌱 Exploring **LLMs, RAG systems, and MLOps**
-- ✍️ Writing on [**Medium**](https://medium.com/@fathir.majeed) about data and AI
-- 💬 Ask me about **machine learning, data pipelines, or model deployment**
-- 📫 Reach me through my [**portfolio**](https://www.fathir.live/)
-
-<br/>
-
 <div align="center">
 
-### ✨ *"In God we trust. All others must bring data."* — W. Edwards Deming
+📫 Let's connect on [**LinkedIn**](https://www.linkedin.com/in/mohamed-fathir-538951204/) or through my [**portfolio**](https://www.fathir.live/).
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%"/>
 
