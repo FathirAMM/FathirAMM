@@ -29,7 +29,7 @@ I'm an **AI Engineer at Zayed for Good Foundation** in Abu Dhabi. I build AI tha
 
 <table>
 <tr>
-<td width="80" align="center" valign="top"><img src="assets/logos/zayed-for-good.png" width="56" alt="Zayed for Good Foundation"/></td>
+<td width="128" align="center" valign="top"><img src="assets/logos/zayed-for-good.png" width="120" alt="Zayed for Good Foundation"/></td>
 <td valign="top">
 <b>AI Engineer</b> · Zayed for Good Foundation<br/>
 <sub>Mar 2026 – Present · Abu Dhabi, UAE</sub>
@@ -42,7 +42,7 @@ I'm an **AI Engineer at Zayed for Good Foundation** in Abu Dhabi. I build AI tha
 </td>
 </tr>
 <tr>
-<td width="80" align="center" valign="top"><img src="assets/logos/kainovation.png" width="56" alt="Kainovation Technologies"/></td>
+<td width="128" align="center" valign="top"><img src="assets/logos/kainovation.png" width="56" alt="Kainovation Technologies"/></td>
 <td valign="top">
 <b>AI Engineer</b> · Kainovation Technologies<br/>
 <sub>Jul 2024 – Jan 2026</sub>
@@ -63,7 +63,7 @@ I'm an **AI Engineer at Zayed for Good Foundation** in Abu Dhabi. I build AI tha
 </td>
 </tr>
 <tr>
-<td width="80" align="center" valign="top"><img src="assets/logos/freelance.png" width="56" alt="Freelance"/></td>
+<td width="128" align="center" valign="top"><img src="assets/logos/freelance.png" width="56" alt="Freelance"/></td>
 <td valign="top">
 <b>AI Engineer | Data Scientist</b> · Freelance<br/>
 <sub>Jan 2021 – Present</sub>
@@ -81,11 +81,11 @@ I'm an **AI Engineer at Zayed for Good Foundation** in Abu Dhabi. I build AI tha
 
 <table>
 <tr>
-<td width="80" align="center" valign="top"><img src="assets/logos/uoc.png" width="56" alt="University of Colombo"/></td>
+<td width="128" align="center" valign="top"><img src="assets/logos/uoc.png" width="56" alt="University of Colombo"/></td>
 <td valign="top"><b>BSc (Hons) in IT & Management, AI</b> · University of Colombo, Sri Lanka<br/><sub>Mar 2020 – Jun 2024 · CGPA 3.64 / 4.00</sub></td>
 </tr>
 <tr>
-<td width="80" align="center" valign="top"><img src="assets/logos/jlu-giessen.png" width="56" alt="Justus Liebig University Giessen"/></td>
+<td width="128" align="center" valign="top"><img src="assets/logos/jlu-giessen.png" width="56" alt="Justus Liebig University Giessen"/></td>
 <td valign="top"><b>IT Systems in Enterprises</b> · Justus Liebig University Giessen, Germany (student exchange)<br/><sub>Apr 2023 – Oct 2023</sub></td>
 </tr>
 </table>
