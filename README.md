@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00D9FF&center=true&vCenter=true&width=640&lines=AI+Engineer+at+Zayed+for+Good+Foundation;Building+AI+agents+and+RAG+systems;Document+AI+and+OCR+with+vision-language+models;Private%2C+on-premise+LLMs" alt="Typing intro" />
 
-<a href="https://www.fathir.live/"><img src="https://img.shields.io/badge/Portfolio-fathir.live-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+<a href="https://mohamedfathir.com/"><img src="https://img.shields.io/badge/Portfolio-mohamedfathir.com-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
 <a href="https://www.linkedin.com/in/mohamed-fathir-538951204/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://medium.com/@fathir.majeed"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium"/></a>
 <a href="https://www.instagram.com/mohamed.fathir/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
@@ -180,7 +180,7 @@ I'm an **AI Engineer at Zayed for Good Foundation** in Abu Dhabi. I build AI tha
 
 <div align="center">
 
-📫 Let's connect on [**LinkedIn**](https://www.linkedin.com/in/mohamed-fathir-538951204/) or through my [**portfolio**](https://www.fathir.live/).
+📫 Let's connect on [**LinkedIn**](https://www.linkedin.com/in/mohamed-fathir-538951204/) or through my [**portfolio**](https://mohamedfathir.com/).
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=120&section=footer" width="100%"/>
 
